@@ -1,0 +1,1351 @@
+{
+  "sample_rate": 22050,
+  "n_fft": 4096,
+  "hop": 1024,
+  "estimators": [
+    "chroma",
+    "logchroma",
+    "peak",
+    "template"
+  ],
+  "signals": {
+    "sine": {
+      "audio_file": "sine_A4.wav",
+      "duration": 1.0,
+      "frames": {
+        "chroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "logchroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "peak": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "template": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ]
+      }
+    },
+    "saw": {
+      "audio_file": "saw_A4.wav",
+      "duration": 1.0,
+      "frames": {
+        "chroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "logchroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "peak": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "template": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ]
+      }
+    },
+    "bright": {
+      "audio_file": "bright_A4.wav",
+      "duration": 1.0,
+      "frames": {
+        "chroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "logchroma": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ],
+        "peak": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 4,
+            "note": "E",
+            "note_ru": "ми"
+          }
+        ],
+        "template": [
+          {
+            "time": 0.09287981859410431,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.13931972789115646,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.18575963718820862,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.23219954648526078,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.2786394557823129,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.3250793650793651,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.37151927437641724,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.4179591836734694,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.46439909297052157,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5108390022675737,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.5572789115646258,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.603718820861678,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6501587301587302,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.6965986394557823,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7430385487528345,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.7894784580498866,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8359183673469388,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          },
+          {
+            "time": 0.8823582766439909,
+            "pitch_class": 9,
+            "note": "A",
+            "note_ru": "ля"
+          }
+        ]
+      }
+    }
+  }
+}
